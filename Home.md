@@ -20,6 +20,6 @@ docker run -it --name=owserver --net=host -v /etc/localtime:/etc/localtime:ro -v
       --schedule "0 0 0 * * SUN" \
       --cleanup
 
-+ starts watchtower and lets it check every sunday if a new version of latest is available
++ starts watchtower and let it check every sunday if a new version of latest is available
 + if so, it downloads latest, removes the old one and starts the new one
 + finally it informs via telegram what has been done
