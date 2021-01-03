@@ -23,3 +23,8 @@ docker run -it --name=owserver --net=host -v /etc/localtime:/etc/localtime:ro -v
 + starts watchtower and let it check every sunday if a new version of latest is available
 + if so, it downloads latest, removes the old one and starts the new one
 + finally it informs via telegram what has been done
+
+### configure network - testing in progress
+`docker network create testnet`
+
+`docker run -d --rm --name=owserver --network testnet --network-alias owserver -p 2121:2121 -v /etc/localtime:/etc/localtime:ro -v ~/dockertests/owserver:/root/.local/share --device=/dev/ttyS0 -e CUSTOM_CONFIG_ENABLED=1 -e CUSTOM_CONFIG_FILE=/root/.local/share/owfs.example roobbb/owserver:dev`
