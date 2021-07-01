@@ -1,30 +1,29 @@
 # Welcome to the wiki for the docker container project "roobbb/owserver".
 
-### run command for testing purposes (e.g. different archs)
-`
-docker run -it --name=owserver --net=host -v /etc/localtime:/etc/localtime:ro -v ~/mypath/owserver:/root/.local/share --device=/dev/ttyS0 -e CUSTOM_CONFIG_ENABLED=1 -e CUSTOM_CONFIG_FILE=/root/.local/share/owfs.example roobbb/owserver:dev
-`
-+ starts owserver, owhttpd and owftpd
-+ you can reach the webif via http://yourhostIP:2121/
 
-### keeping container up to date on your Raspi
++ **Home of owfs (owserver etc.) is https://owfs.org**
++ **This container is based on debian-slim:stable and installs owserver, owhttpd and owftpd via apt-get - no sourcecode changes**
++ **intended to use together with the SmartHome Systems like FHEM on a Raspberry-PI or any other machine (may even work in other SmartHome scenarios, but not tested)**
++ **Dev-version is always for testing purposes only.**
++ **Latest will always come from main-branch.**
++ **you can find source files on github [ https://github.com/roobbb/owserver ] to provide an inside into the deep or to build the container on your own**
 
-    docker run -d \
-     --name watchtower \
-     --restart=always \
-     -v /etc/timezone:/etc/timezone:ro \
-     -v /var/run/docker.sock:/var/run/docker.sock \
-     -e WATCHTOWER_NOTIFICATIONS=shoutrrr \
-     -e WATCHTOWER_NOTIFICATION_URL="telegram://123456789:aabbccddeef-abcdefghijklmnopqrstuvw@telegram?channels=987654321" \
-     containrrr/watchtower:armhf-latest \
-      --schedule "0 0 0 * * SUN" \
-      --cleanup
+### Variables declared inside docker-file for setting defaults:
 
-+ starts watchtower and let it check every sunday if a new version of latest is available
-+ if so, it downloads latest, removes the old one and starts the new one
-+ finally it informs via telegram what has been done
+|VAR               |VALUE   |hint                                                                                     |
+|------------------|:----------:|--------------------------------------------------------------------------|
+|WEB_PORT   |2121     |sets value inside /etc/owfs.conf for http port             | 
+|OWFS_PORT|4304      |sets value  inside /etc/owfs.conf for owserver's port|
+|FTP_PORT    |2120      |sets value inside /etc/owfs.conf for ftp port                |
+|OW_DEVICE |onewire|sets value inside /etc/owfs.conf for mapped device  |
+|OW_SERVER|127.0.0.1|sets value inside /etc/owfs.conf for owserver's adress<br>use 127.0.0.1 when a locally installed service should have access<br>set a name or alias when another container should get access see examples for more details|
 
-### configure network - testing in progress
-`docker network create testnet`
+Those variables can be overwritten when starting the container. The new value from cli will be put inside the containers /etc/owfs.conf again and substitute the defaults.
 
-`docker run -d --rm --name=owserver --network testnet --network-alias owserver -p 2121:2121 -v /etc/localtime:/etc/localtime:ro -v ~/dockertests/owserver:/root/.local/share --device=/dev/ttyS0 -e CUSTOM_CONFIG_ENABLED=1 -e CUSTOM_CONFIG_FILE=/root/.local/share/owfs.example roobbb/owserver:dev`
+### Variables evaluated by main script (start.sh) when starting the container
+
+|VAR               |VALUE   |hint                                                                                     |
+|------------------|:----------:|--------------------------------------------------------------------------|
+|CUSTOM_CONFIG_ENABLED|1                         |starts with full custom config file, other than 1 means disabled| 
+|CUSTOM_CONFIG_FILE          |/path/filename|set the full path and filename of the custom config <br> make sure you mapped it in there (e.g. -v /mypath/to_my_config:/root/.local/share)|
+|SERVICES_LVL|1, 2 or 3| 1 starts owserver only, no owhttpd or owftpd<br>2 starts owserver and owhttpd, no owftpd<br>3 start all 3 services<br>leaving this away or giving any other value than 1-3 means use the default: 3|
