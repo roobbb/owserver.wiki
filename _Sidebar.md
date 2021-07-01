@@ -4,7 +4,7 @@
    2.2. [start owserver only with default values][expl2] \
    2.3. [overwriting defaults][expl3] \
    2.4. [running a custom config][expl4]
-3. [Definitions][defs]
+3. [SmartHome access][defs]
 
 [home]: https://github.com/roobbb/owserver/wiki/Home
 [expl]: https://github.com/roobbb/owserver/wiki/2.-Run-Examples
@@ -12,4 +12,4 @@
   [expl2]: https://github.com/roobbb/owserver/wiki/2.2.-start-owserver-only-with-default-values
   [expl3]: https://github.com/roobbb/owserver/wiki/2.3.-overwriting-defaults
   [expl4]: https://github.com/roobbb/owserver/wiki/2.4.-running-a-custom-config
-[defs]: https://github.com/roobbb/owserver/wiki/3.-Definitions
+[defs]: https://github.com/roobbb/owserver/wiki/3.-3. SmartHome-access
