@@ -7,6 +7,7 @@
    2.5. [run standard config and network-alias][expl5]
 3. [SmartHome access][defs]
 4. [automated updates][updates]
+5. [testing and playing around][tests]
 
 [home]: https://github.com/roobbb/owserver/wiki/Home
 [expl]: https://github.com/roobbb/owserver/wiki/2.-Run-Examples
@@ -17,3 +18,4 @@
   [expl5]: https://github.com/roobbb/owserver/wiki/2.5.-run-with-standard-config-and-network-alias
 [defs]: https://github.com/roobbb/owserver/wiki/3.-SmartHome-access
 [updates]: https://github.com/roobbb/owserver/wiki/4.-automated-updates
+[tests]: https://github.com/roobbb/owserver/wiki/5.-testing-and-playing-around
