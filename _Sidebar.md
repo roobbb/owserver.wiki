@@ -9,7 +9,7 @@
 [home]: https://github.com/roobbb/owserver/wiki/Home
 [expl]: https://github.com/roobbb/owserver/wiki/2.-Run-Examples
   [expl1]: https://github.com/roobbb/owserver/wiki/2.1.-start-with-standard-config
-  [expl2]: https://github.com/roobbb/owserver/wiki/
-  [expl3]: https://github.com/roobbb/owserver/wiki/
-  [expl4]: https://github.com/roobbb/owserver/wiki/
+  [expl2]: https://github.com/roobbb/owserver/wiki/2.2.-start-owserver-only-with-default-values
+  [expl3]: https://github.com/roobbb/owserver/wiki/2.3.-overwriting-defaults
+  [expl4]: https://github.com/roobbb/owserver/wiki/2.4.-running-a-custom-config
 [defs]: https://github.com/roobbb/owserver/wiki/3.-Definitions
