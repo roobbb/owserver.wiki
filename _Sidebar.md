@@ -6,7 +6,7 @@
    2.4. [running a custom config][expl4]
 3. [Definitions][defs]
 
-[home]: https://github.com/roobbb/owserver/wiki/1.-Home
+[home]: https://github.com/roobbb/owserver/wiki/Home
 [expl]: https://github.com/roobbb/owserver/wiki/2.-Run-Examples
   [expl1]: https://github.com/roobbb/owserver/wiki/2.1.-start-with-standard-config
   [expl2]: https://github.com/roobbb/owserver/wiki/
