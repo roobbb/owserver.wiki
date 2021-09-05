@@ -8,6 +8,7 @@
 3. [SmartHome access][defs]
 4. [automated updates][updates]
 5. [testing and playing around][tests]
+6. [Troubleshooting][trouble]
 
 [home]: https://github.com/roobbb/owserver/wiki/Home
 [expl]: https://github.com/roobbb/owserver/wiki/2.-Run-Examples
@@ -19,3 +20,4 @@
 [defs]: https://github.com/roobbb/owserver/wiki/3.-SmartHome-access
 [updates]: https://github.com/roobbb/owserver/wiki/4.-automated-updates
 [tests]: https://github.com/roobbb/owserver/wiki/5.-testing-and-playing-around
+[trouble]: https://github.com/roobbb/owserver/wiki/6.-Troubleshooting
