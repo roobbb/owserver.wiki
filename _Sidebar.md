@@ -5,9 +5,9 @@
    2.3. [overwriting defaults][expl3] \
    2.4. [running a custom config][expl4] \
    2.5. [run standard config and network-alias][expl5]
-3. [SmartHome access][defs]
-   3.1. [FHEM][defs1]
-   3.2. [OenHAB][defs2]
+3. [SmartHome access][defs] \
+   3.1. [examples for FHEM][defs1] \
+   3.2. [examples for OpenHAB][defs2]
 4. [automated updates][updates]
 5. [testing and playing around][tests]
 6. [Troubleshooting][trouble]
@@ -20,8 +20,8 @@
   [expl4]: https://github.com/roobbb/owserver/wiki/2.4.-running-a-custom-config
   [expl5]: https://github.com/roobbb/owserver/wiki/2.5.-run-with-standard-config-and-network-alias
 [defs]: https://github.com/roobbb/owserver/wiki/3.-SmartHome-access
-  [desf1]: https://github.com/roobbb/owserver/wiki/3.1.-examples-for-FHEM
-  [desf2]: https://github.com/roobbb/owserver/wiki/3.2.-examples-for-OpenHAB
+  [defs1]: https://github.com/roobbb/owserver/wiki/3.1.-examples-for-FHEM
+  [defs2]: https://github.com/roobbb/owserver/wiki/3.2.-examples-for-OpenHAB
 [updates]: https://github.com/roobbb/owserver/wiki/4.-automated-updates
 [tests]: https://github.com/roobbb/owserver/wiki/5.-testing-and-playing-around
 [trouble]: https://github.com/roobbb/owserver/wiki/6.-Troubleshooting
