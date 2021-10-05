@@ -4,7 +4,7 @@
 + **Home of owfs (owserver etc.) is https://owfs.org**
 + **This container is based on debian-slim:stable and installs owserver, owhttpd and owftpd via apt-get - no sourcecode changes**
 + **Dev-version is always for testing purposes only and Latest will always come from main-branch.**
-+ **intended to use together with the SmartHome Systems like FHEM on a Raspberry-PI or any other machine (may even work in other SmartHome scenarios, but not tested)**
++ **intended to use together with SmartHome systems like FHEM or OpenHAB on a Raspberry-PI or any other machine (may even work in other SmartHome scenarios, but not all can be tested)**
 + **the access from an IoT System to this OW-server docker container may change in the future or possibly do not work in complex network scenarios --> please place Issues here if you have any - the people supporting a SmartHome system are not responsible for this docker**
 
 ### Variables declared inside docker-file for setting defaults:
