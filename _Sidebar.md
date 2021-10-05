@@ -7,7 +7,7 @@
    2.5. [run standard config and network-alias][expl5]
 3. [SmartHome access][defs] \
    3.1. [examples for FHEM][defs1] \
-   3.2. [examples for OpenHAB][defs2]
+   3.2. [examples for OpenHAB][defs2] \
    3.3. [example for Home Assistant][defs3]
 4. [automated updates][updates]
 5. [testing and playing around][tests]
