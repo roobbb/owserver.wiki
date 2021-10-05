@@ -1,4 +1,4 @@
-# Welcome to the wiki for the docker container project "roobbb/owserver".
+# Welcome to the wiki for the docker container project "roobbb/owserver"
 
 
 + **Home of owfs (owserver etc.) is https://owfs.org**
