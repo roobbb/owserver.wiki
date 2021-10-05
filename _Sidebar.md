@@ -8,7 +8,8 @@
 3. [SmartHome access][defs] \
    3.1. [examples for FHEM][defs1] \
    3.2. [examples for OpenHAB][defs2] \
-   3.3. [example for Home Assistant][defs3]
+   3.3. [example for Home Assistant][defs3] \
+   3.4. [example for ioBroker][defs4]
 4. [automated updates][updates]
 5. [testing and playing around][tests]
 6. [Troubleshooting][trouble]
@@ -24,6 +25,7 @@
   [defs1]: https://github.com/roobbb/owserver/wiki/3.1.-examples-for-FHEM
   [defs2]: https://github.com/roobbb/owserver/wiki/3.2.-examples-for-OpenHAB
   [defs3]: https://github.com/roobbb/owserver/wiki/3.3.-example-for-Home-Assistant
+  [defs4]: https://github.com/roobbb/owserver/wiki/3.4.-example-for-ioBroker
 [updates]: https://github.com/roobbb/owserver/wiki/4.-automated-updates
 [tests]: https://github.com/roobbb/owserver/wiki/5.-testing-and-playing-around
 [trouble]: https://github.com/roobbb/owserver/wiki/6.-Troubleshooting
